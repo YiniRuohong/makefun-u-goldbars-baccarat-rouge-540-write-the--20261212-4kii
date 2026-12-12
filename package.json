@@ -1,0 +1,14 @@
+{
+  "name": "makefun-u-goldbars-baccarat-rouge-540-write-the--20261211-9yof",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "make.fun bounty entry: an original inspired-by Baccarat Rouge 540 home recipe, written as a 1-199 character artifact by a plain Node 22 TypeScript program.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
